@@ -30,13 +30,8 @@ function wrapTextInTextarea() {
 
 
     const exactText = textarea.value.substring(start, end);
-    const escapedText = exactText
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;');
 
-
-    const wrappedText = `<pre><code>\n${escapedText}\n</code></pre>`;
+    const wrappedText = `<pre><code>\n${exactText}\n</code></pre>`;
 
     textarea.value =
         textarea.value.substring(0, start) +
